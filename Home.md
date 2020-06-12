@@ -9,12 +9,12 @@ Note that `g2p-aggregator` is a heavily-modified fork of OHSU's [https://github.
 
 # Getting Started
 
-*Prerequisites:* Docker, docker-compose.
+**Prerequisites:** Docker, docker-compose.
 
 The quickest way to obtain all of SVIP is the following:
 
 ```
-git clone --recursive git@gitlab.ethz.ch:svip/coordinator.git svip
+git clone --recursive git@github.com:SVIPdb/coordinator.git svip
 cd svip
 cd svip-o-vue; git checkout master; cd ..
 cd svip_api; git checkout master; cd ..
