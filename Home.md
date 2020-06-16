@@ -16,10 +16,7 @@ The quickest way to obtain all of SVIP is the following:
 ```
 git clone --recursive git@github.com:SVIPdb/coordinator.git svip
 cd svip
-cd svip-o-vue; git checkout master; cd ..
-cd svip_api; git checkout master; cd ..
-cd outputs; git checkout master; cd ..
-cd g2p-aggregator; git checkout v0.11; cd ..
+git submodule foreach -q --recursive 'git checkout $(git config -f $toplevel/.gitmodules submodule.$name.branch || echo master)'
 ```
 
 Once the checkout process has completed, you may run the following to bring up SVIP's database, API server, and frontend:
